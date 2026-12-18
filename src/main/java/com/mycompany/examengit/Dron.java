@@ -59,4 +59,8 @@ public class Dron {
         }
         return enVuelo;
     }
+    
+    void mostrarEstado() {
+        System.out.println("DRON -> Altura: " + altura + " m | Batería: " + bateria + "% | En vuelo: " + enVuelo);
+    }
 }
